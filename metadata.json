@@ -1,0 +1,6 @@
+{
+  "name": "AI Render Engine Studio",
+  "description": "Entorno híbrido de post-producción y renderizado arquitectónico fotorrealista con control paramétrico determinista, referencias multimodales indexadas, máscara de inpainting y telemetría financiera en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
